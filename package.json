@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "node server/dev.js",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node render-server.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.5",
